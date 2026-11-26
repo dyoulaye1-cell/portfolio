@@ -1,0 +1,862 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Vanessa Meli Dyoulaye</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Portfolio de Vanessa Meli Dyoulaye, Douala, Cameroun : entrepreneuriat, gestion de projets, mobilisation de financements et marketing 360°, pour des projets de tous secteurs, avec une expertise en énergie.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap">
+<style>
+/* Mise en page : grille de 4 colonnes, en-tête à 3 cellules, menu plein écran, sections sombres séparées par des filets fins. */
+:root {
+  --bg: #181b24;
+  --bg-deep: #12141b;
+  --fg: #ffffff;
+  --mut: #9ea5b2;
+  --line: rgba(255,255,255,.14);
+  --line-soft: rgba(255,255,255,.08);
+  --sun: #e9a45a;
+  --font: 'Montserrat', 'Helvetica Neue', Arial, sans-serif;
+  --gut: max(16px, env(safe-area-inset-left, 0px));
+  --pad: clamp(16px, 5.2vw, 84px);
+  color-scheme: dark;
+}
+*, *::before, *::after { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { overflow-x: clip; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0; background: var(--bg); color: var(--fg);
+  font-family: var(--font); font-size: 16px; line-height: 1.6;
+  -webkit-font-smoothing: antialiased; overflow-x: hidden;
+}
+body::after { /* grain */
+  content: ""; position: fixed; inset: 0; pointer-events: none; z-index: 1; opacity: .07;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+a { color: inherit; text-decoration: none; }
+img { display: block; max-width: 100%; }
+button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
+:focus-visible { outline: 1px solid var(--fg); outline-offset: 4px; }
+h1, h2, h3, p, ul { margin: 0; }
+ul { padding: 0; list-style: none; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 1px 1px); white-space: nowrap; }
+
+.label { font-size: 12px; font-weight: 500; letter-spacing: .32em; text-transform: uppercase; }
+.mut { color: var(--mut); }
+.wrap { padding-inline: var(--pad); position: relative; z-index: 2; }
+.sec { padding-block: clamp(72px, 10vw, 150px); border-top: 1px solid var(--line-soft); }
+.grid4 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); column-gap: clamp(16px, 2.2vw, 32px); }
+.c2-4 { grid-column: 2 / 5; }
+.h2 { font-size: clamp(30px, 4.2vw, 62px); font-weight: 700; line-height: 1.12; letter-spacing: -.02em; text-wrap: balance; }
+.outline { color: transparent; -webkit-text-stroke: 1.5px var(--fg); }
+.link-line { display: inline-block; font-size: 12px; font-weight: 500; letter-spacing: .32em; text-transform: uppercase; padding-bottom: 10px; border-bottom: 1px solid var(--line); transition: border-color .3s, letter-spacing .3s; }
+.link-line:hover { border-color: var(--fg); letter-spacing: .38em; }
+
+/* En-tête */
+.hdr {
+  position: fixed; z-index: 50; left: var(--pad); right: var(--pad);
+  top: calc(24px + env(safe-area-inset-top, 0px));
+  display: grid; grid-template-columns: 1fr 2fr 1fr; height: 92px;
+  border: 1px solid var(--line); background: rgba(24,27,36,.72);
+  -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+}
+.hdr > * { display: flex; align-items: center; min-width: 0; padding-inline: clamp(14px, 2.6vw, 38px); }
+.hdr > * + * { border-left: 1px solid var(--line); }
+.hdr .l a { display: inline-flex; align-items: center; gap: 14px; }
+.hdr .l a::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--fg); flex: none; }
+.hdr .logo { justify-content: center; font-size: clamp(16px, 1.9vw, 26px); font-weight: 700; letter-spacing: .01em; text-transform: uppercase; text-align: center; }
+.hdr .r { justify-content: space-between; gap: 18px; }
+.hdr .r .cur { display: flex; align-items: center; gap: 18px; flex: 1; }
+.hdr .r .cur::after { content: ""; flex: 1; height: 1px; background: var(--line); max-width: 46px; }
+.burger { width: 38px; height: 26px; display: grid; align-content: space-between; flex: none; }
+.burger i { display: block; height: 2px; background: var(--fg); transition: transform .3s, width .3s; }
+.burger i:nth-child(2) { width: 70%; justify-self: end; }
+.burger:hover i:nth-child(2) { width: 100%; }
+
+/* Menu plein écran */
+.menu { position: fixed; inset: 0; z-index: 100; background: var(--bg-deep); display: grid; grid-template-rows: auto 1fr auto; padding: calc(24px + env(safe-area-inset-top, 0px)) var(--pad) calc(28px + env(safe-area-inset-bottom, 0px)); overflow-y: auto; }
+.menu-top { display: flex; justify-content: space-between; align-items: center; height: 92px; border: 1px solid var(--line); padding-inline: clamp(14px, 2.6vw, 38px); }
+.menu-top b { font-size: clamp(16px, 1.9vw, 26px); text-transform: uppercase; }
+.menu nav { display: grid; align-content: center; padding-block: 40px; }
+.menu nav a { display: flex; align-items: baseline; gap: 24px; font-size: clamp(34px, 6.4vw, 92px); font-weight: 700; line-height: 1.12; letter-spacing: -.02em; color: transparent; -webkit-text-stroke: 1.5px var(--fg); width: fit-content; transition: color .25s; }
+.menu nav a:hover, .menu nav a:focus-visible { color: var(--fg); }
+.menu nav a small { font-size: 12px; letter-spacing: .3em; -webkit-text-stroke: 0; color: var(--mut); font-weight: 500; }
+.menu-foot { display: flex; flex-wrap: wrap; gap: 12px 40px; color: var(--mut); font-size: 13px; letter-spacing: .06em; }
+.x-btn { width: 38px; height: 38px; position: relative; }
+.x-btn::before, .x-btn::after { content: ""; position: absolute; left: 3px; right: 3px; top: 50%; height: 2px; background: var(--fg); }
+.x-btn::before { transform: rotate(45deg); } .x-btn::after { transform: rotate(-45deg); }
+
+/* Visuels générés (remplaçables par des photos) */
+.art {
+  --h: 32;
+  background:
+    radial-gradient(circle at 72% 30%, hsl(var(--h) 78% 58% / .95) 0, hsl(var(--h) 70% 46% / .55) 14%, transparent 34%),
+    repeating-radial-gradient(circle at 72% 30%, rgba(255,255,255,.09) 0 1px, transparent 1px 30px),
+    linear-gradient(165deg, hsl(var(--h) 30% 24%), #13151c 78%);
+}
+
+/* Hero */
+.hero { position: relative; min-height: clamp(600px, 92vh, 860px); display: grid; align-content: center; overflow: hidden; border-top: 0; isolation: isolate; }
+.hero .art { position: absolute; inset: 0; z-index: -2; --h: 30; }
+.hero-img { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; filter: saturate(.65) brightness(.78); }
+.hero::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgba(18,20,27,.62), rgba(18,20,27,.42) 45%, rgba(18,20,27,.78)); }
+.marq { overflow: hidden; white-space: nowrap; position: relative; z-index: 2; }
+.marq .trk { display: inline-flex; animation: mq 46s linear infinite; will-change: transform; }
+.marq.rev .trk { animation-direction: reverse; animation-duration: 54s; }
+.marq span { font-size: clamp(44px, 7.4vw, 112px); font-weight: 700; line-height: 1.25; letter-spacing: -.02em; display: inline-flex; align-items: center; }
+.marq span::after { content: ""; width: .16em; height: .16em; border-radius: 50%; background: var(--fg); margin-inline: .5em; }
+.marq.rev span { color: transparent; -webkit-text-stroke: 2px var(--fg); }
+.marq.rev span::after { background: transparent; border: 2px solid var(--fg); width: .14em; height: .14em; }
+@keyframes mq { to { transform: translateX(-50%); } }
+.hero-cta { position: absolute; left: 0; right: 0; bottom: clamp(28px, 6vh, 64px); display: flex; justify-content: center; align-items: center; gap: clamp(28px, 6vw, 90px); z-index: 3; flex-wrap: wrap; padding-inline: var(--pad); }
+.hero-cta .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--fg); }
+.scroll-arrow { position: absolute; right: var(--pad); bottom: clamp(28px, 6vh, 64px); width: 28px; height: 28px; opacity: .8; z-index: 3; }
+
+/* Expertises */
+.svc-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(16px, 2.2vw, 32px); margin-top: clamp(48px, 6vw, 90px); }
+.card { border: 1px solid var(--line); padding: clamp(22px, 2.6vw, 44px); display: flex; flex-direction: column; gap: 22px; min-height: 360px; transition: border-color .3s, background .3s; }
+.card:hover { border-color: rgba(255,255,255,.4); background: rgba(255,255,255,.02); }
+.card .ic { display: flex; align-items: center; margin-inline: calc(-1 * clamp(22px, 2.6vw, 44px)) 0; padding-left: clamp(22px, 2.6vw, 44px); }
+.card .ic svg { width: 60px; height: 60px; padding: 18px; border: 1px solid var(--line); border-radius: 50%; flex: none; }
+.card .ic::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+.card h3 { margin-top: auto; font-size: clamp(22px, 2vw, 28px); font-weight: 500; line-height: 1.25; }
+.card p { color: var(--mut); font-size: 16px; line-height: 1.7; }
+
+/* Bloc intro avec panneau */
+.intro { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(24px, 4vw, 64px); align-items: stretch; }
+.intro .txt { display: flex; flex-direction: column; justify-content: space-between; gap: 48px; padding-block: 8px 0; }
+.panel { position: relative; min-height: clamp(420px, 44vw, 600px); overflow: hidden; display: flex; flex-direction: column; justify-content: flex-end; padding: clamp(20px, 3vw, 44px); --h: 205; }
+.panel::before { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 20%, rgba(18,20,27,.86)); }
+.panel > * { position: relative; }
+.stat { display: grid; grid-template-columns: minmax(78px, auto) 1fr; gap: 22px; align-items: baseline; padding-block: 16px; border-top: 1px solid var(--line); }
+.stat b { font-size: clamp(34px, 4vw, 56px); font-weight: 700; line-height: 1; letter-spacing: -.02em; }
+.stat span { color: #d6dae2; font-size: 14.5px; line-height: 1.5; }
+
+/* Réalisations */
+.work { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); column-gap: clamp(16px, 2.2vw, 32px); }
+.work-side { grid-column: 1; position: relative; }
+.work-side .stick { position: sticky; top: 140px; height: calc(100vh - 200px); min-height: 420px; display: flex; flex-direction: column; justify-content: space-between; align-items: flex-start; }
+.circle { position: relative; width: 150px; height: 150px; border-radius: 50%; border: 1px solid var(--line); display: grid; place-items: center; text-align: center; transition: background .3s, color .3s, border-color .3s; }
+.circle:hover { background: var(--fg); color: var(--bg); border-color: var(--fg); }
+.circle svg { position: absolute; inset: -1px; width: calc(100% + 2px); height: calc(100% + 2px); animation: spin 9s linear infinite; }
+.circle svg circle { fill: none; stroke: var(--fg); stroke-width: 1.5; stroke-dasharray: 120 600; transform-origin: center; }
+.circle:hover svg { opacity: 0; }
+@keyframes spin { to { transform: rotate(360deg); } }
+.work-list { grid-column: 2 / 5; display: grid; gap: clamp(64px, 9vw, 140px); }
+.proj { display: grid; grid-template-columns: 2fr 1fr; gap: clamp(16px, 2.2vw, 32px); }
+.proj:nth-child(even) { grid-template-columns: 1fr 2fr; }
+.proj:nth-child(even) .pic { order: 2; }
+.pic { position: relative; aspect-ratio: 1 / 1; max-height: 640px; width: 100%; overflow: hidden; display: grid; place-items: center; }
+.pic .w { font-size: clamp(40px, 6.4vw, 104px); font-weight: 700; letter-spacing: -.03em; color: transparent; -webkit-text-stroke: 1.5px rgba(255,255,255,.85); text-transform: uppercase; transition: transform .6s, color .4s; }
+.proj:hover .pic .w { color: rgba(255,255,255,.12); transform: scale(1.04); }
+.proj-info { display: flex; flex-direction: column; justify-content: space-between; gap: 28px; min-width: 0; }
+.pic > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .8s; }
+.proj:hover .pic > img { transform: scale(1.03); }
+.pic > img.inset { inset: auto; right: 5%; bottom: 0; width: 34%; height: 56%; border-radius: 999px 999px 0 0; border: 2px solid var(--bg); object-fit: cover; object-position: 50% 20%; z-index: 2; transition: none; }
+.proj:hover .pic > img.inset { transform: none; }
+.pic.photo::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 60%, rgba(18,20,27,.5)); }
+.pic2 { margin: 0; }
+.pic2 img { width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; }
+.pic2 figcaption { margin-top: 10px; color: var(--mut); font-size: 13px; line-height: 1.5; }
+.sub-label { margin-top: 18px; }
+.proj-info h3 { font-size: clamp(24px, 2.3vw, 34px); font-weight: 500; line-height: 1.22; }
+.proj-info p { margin-top: 14px; color: var(--mut); font-size: 15px; line-height: 1.7; }
+
+/* Organisations */
+.logos { overflow: hidden; border-block: 1px solid var(--line-soft); }
+.logos .trk { display: flex; width: max-content; animation: mq 40s linear infinite; }
+.logo-item { width: clamp(300px, 28vw, 440px); aspect-ratio: 1.34; flex: none; display: grid; place-items: center; position: relative; padding: 24px; text-align: center; }
+.logo-item::before { content: ""; position: absolute; inset: 14% 4%; border: 1px solid var(--line-soft); border-radius: 50%; }
+.logo-item span { position: relative; font-size: clamp(20px, 2.1vw, 30px); font-weight: 600; letter-spacing: .04em; color: #b4bac6; text-transform: uppercase; }
+
+/* Citations */
+.quote-sec { padding: 0; }
+.quote { display: grid; grid-template-columns: 100px minmax(0, 1.6fr) minmax(0, 1fr); border-block: 1px solid var(--line-soft); }
+.q-nav { display: grid; grid-template-rows: 1fr 1fr; border-inline: 1px solid var(--line-soft); }
+.q-nav button { writing-mode: vertical-rl; transform: rotate(180deg); text-align: center; font-size: 12px; letter-spacing: .32em; font-weight: 500; transition: background .3s; }
+.q-nav button:hover { background: rgba(255,255,255,.05); }
+.q-nav button + button { border-top: 1px solid var(--line-soft); }
+.q-body { padding: clamp(32px, 5vw, 80px); display: flex; flex-direction: column; justify-content: space-between; gap: 56px; min-width: 0; }
+.q-body blockquote { margin: 0; font-size: clamp(24px, 2.8vw, 42px); font-weight: 500; line-height: 1.35; letter-spacing: -.01em; text-wrap: pretty; }
+.q-by { display: flex; align-items: center; gap: 22px; }
+.q-by .av { width: 74px; height: 74px; border-radius: 50%; overflow: hidden; flex: none; border: 1px solid var(--line); }
+.q-by .av img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 22%; }
+.q-by b { display: block; font-weight: 500; font-size: 20px; }
+.q-pic { margin: clamp(20px, 3vw, 44px); min-height: 360px; transition: filter .4s; }
+
+/* À propos */
+.about { text-align: center; }
+.about .h2 { margin-top: 28px; }
+.arches { display: grid; grid-template-columns: 1fr minmax(260px, 330px) 1fr; gap: clamp(16px, 3vw, 48px); align-items: end; margin-top: clamp(48px, 6vw, 90px); }
+.arch { position: relative; border-radius: 999px 999px 0 0; overflow: hidden; min-height: 400px; }
+.arch.main { min-height: 460px; background: #20242e; }
+.arch.main img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 14%; }
+.arch.main::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 55%, rgba(18,20,27,.7)); }
+.arch.side { display: flex; flex-direction: column; justify-content: flex-end; gap: 10px; text-align: left; padding: 40px clamp(24px, 3.4vw, 52px) clamp(70px, 8.5vw, 130px); background: rgba(255,255,255,.035); border: 1px solid var(--line-soft); border-bottom: 0; }
+.arch.side h3 { font-size: 22px; font-weight: 500; line-height: 1.3; }
+.arch.side p { color: var(--mut); font-size: 15px; }
+.big-name { position: relative; z-index: 3; margin: -0.55em 0 0; font-size: clamp(40px, 8.4vw, 130px); font-weight: 700; letter-spacing: -.03em; line-height: 1; pointer-events: none; }
+.bio { max-width: 760px; margin: 48px auto 0; display: grid; gap: 18px; color: #cdd2db; font-size: 17px; line-height: 1.8; text-align: left; }
+.bio strong { color: var(--fg); font-weight: 600; }
+
+/* Parcours */
+.xp-list { border-top: 1px solid var(--line-soft); }
+.xp { border-bottom: 1px solid var(--line-soft); }
+.xp > button { width: 100%; text-align: left; display: grid; grid-template-columns: minmax(130px, 220px) 1fr 28px; gap: clamp(16px, 3vw, 48px); align-items: center; padding-block: clamp(28px, 3.6vw, 52px); }
+.xp .d { font-size: clamp(22px, 2.5vw, 34px); font-weight: 700; letter-spacing: -.01em; display: flex; align-items: center; gap: 22px; }
+.xp .d::after { content: ""; flex: 1; height: 1px; background: var(--line); min-width: 24px; max-width: 70px; }
+.xp .t { font-size: clamp(22px, 3vw, 44px); font-weight: 600; letter-spacing: -.01em; color: transparent; -webkit-text-stroke: 1px rgba(255,255,255,.9); line-height: 1.15; transition: color .3s; }
+.xp .t small { display: block; margin-top: 10px; font-size: 14px; letter-spacing: .02em; font-weight: 500; -webkit-text-stroke: 0; color: var(--mut); }
+.xp > button:hover .t, .xp > button[aria-expanded="true"] .t { color: var(--fg); }
+.xp .pm { width: 24px; height: 24px; position: relative; }
+.xp .pm::before, .xp .pm::after { content: ""; position: absolute; left: 0; right: 0; top: 50%; height: 1.5px; background: var(--fg); transition: transform .3s; }
+.xp .pm::after { transform: rotate(90deg); }
+.xp > button[aria-expanded="true"] .pm::after { transform: rotate(0); }
+.xp-body { padding: 0 0 clamp(28px, 3.6vw, 52px); display: grid; grid-template-columns: minmax(130px, 220px) 1fr 28px; gap: clamp(16px, 3vw, 48px); }
+.xp-body ul { grid-column: 2; display: grid; gap: 12px; color: #cdd2db; font-size: 16px; line-height: 1.7; max-width: 780px; }
+.xp-body li { padding-left: 22px; position: relative; }
+.xp-body li::before { content: ""; position: absolute; left: 0; top: .78em; width: 8px; height: 1px; background: var(--fg); }
+
+/* Compétences */
+.pills { display: flex; flex-wrap: wrap; gap: 12px; margin-top: clamp(40px, 5vw, 70px); }
+.pills li { border: 1px solid var(--line); padding: 12px 22px; font-size: 15px; border-radius: 999px; transition: background .3s, color .3s, border-color .3s; }
+.pills li:hover { background: var(--fg); color: var(--bg); border-color: var(--fg); }
+.sub-h { margin-top: clamp(56px, 7vw, 100px); }
+.mk { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(16px, 2.2vw, 32px); margin-top: 36px; }
+.mk .card { min-height: 280px; }
+.mk .card h3 { margin-top: 0; }
+.mk .card .label { margin-bottom: auto; }
+.cert { display: grid; grid-template-columns: 150px 1fr; gap: 24px; padding-block: 24px; border-bottom: 1px solid var(--line-soft); align-items: baseline; }
+.cert:first-of-type { border-top: 1px solid var(--line-soft); }
+.cert b { font-weight: 700; font-size: 18px; }
+.cert span { font-size: 17px; font-weight: 500; }
+.cert em { display: block; font-style: normal; color: var(--mut); font-size: 14px; margin-top: 4px; font-weight: 400; }
+.chips-sm { margin-top: 22px; color: var(--mut); font-size: 15px; line-height: 1.9; }
+
+/* Contact */
+.contact { text-align: center; display: grid; justify-items: center; gap: 28px; position: relative; overflow: hidden; }
+.contact .h2 { max-width: 15ch; margin-inline: auto; }
+.btn-ell { position: relative; z-index: 2; display: inline-grid; place-items: center; padding: 30px 64px; border: 1px solid var(--line); border-radius: 50%; font-size: 12px; letter-spacing: .32em; font-weight: 500; text-transform: uppercase; transition: background .3s, color .3s, border-color .3s; }
+.btn-ell:hover { background: var(--fg); color: var(--bg); border-color: var(--fg); }
+.arrows { width: 100%; max-width: 1100px; height: 150px; opacity: .35; margin-top: 8px; }
+.contact-lines { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px 44px; color: #cdd2db; font-size: 16px; }
+.contact-lines button { text-decoration: underline; text-underline-offset: 5px; text-decoration-color: var(--line); }
+.contact-lines button:hover { text-decoration-color: var(--fg); }
+
+/* Pied de page */
+.foot { background: var(--bg-deep); padding-block: clamp(70px, 8vw, 110px) 40px; border-top: 1px solid var(--line-soft); text-align: center; }
+.foot nav { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 700px; margin-inline: auto; column-gap: 30px; }
+.foot nav a { padding-block: 28px; border-bottom: 1px solid var(--line-soft); font-size: 12px; letter-spacing: .32em; font-weight: 500; text-transform: uppercase; transition: color .3s, border-color .3s; }
+.foot nav a:hover { border-color: var(--fg); }
+.social { display: flex; justify-content: center; gap: 18px; margin-top: 54px; }
+.social a { width: 60px; height: 60px; border: 1px solid var(--line-soft); border-radius: 50%; display: grid; place-items: center; transition: border-color .3s, background .3s; }
+.social a:hover { border-color: var(--fg); background: rgba(255,255,255,.05); }
+.social svg { width: 22px; height: 22px; }
+.copy { margin-top: 56px; color: var(--mut); font-size: 13px; letter-spacing: .06em; }
+
+.lead { margin-top: 22px; max-width: 640px; color: var(--mut); font-size: 18px; line-height: 1.7; }
+.svc-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.svc-cards .card { min-height: 400px; }
+.proof { margin-top: 6px; padding-top: 18px; border-top: 1px solid var(--line-soft); font-size: 13.5px; color: #cdd2db; line-height: 1.65; }
+.proof .label { display: block; margin-bottom: 8px; font-size: 10.5px; }
+.sector { margin-top: clamp(40px, 5vw, 70px); display: grid; gap: 12px; }
+.sector p { font-size: clamp(20px, 2.2vw, 30px); font-weight: 500; line-height: 1.35; max-width: 780px; }
+.whom { margin-top: 44px; }
+.whom .pills { margin-top: 16px; }
+.svc-cta { margin-top: 48px; }
+.xp .d.sm { font-size: clamp(15px, 1.5vw, 20px); }
+.xp .d { white-space: nowrap; }
+.pic.logo { background: #fff; }
+.pic.logo > img { object-fit: contain; padding: 9%; }
+.pic.logo.dark { background: #000; }
+.pic.logo.dark > img { padding: 5%; }
+.pic.logo.wide > img { padding: 6%; }
+.pic.poster { background: var(--bg-deep); }
+.pic.poster > img { object-fit: contain; }
+.pic.poster { aspect-ratio: 16 / 9; align-self: center; }
+.badge { width: 84px; height: 84px; border-radius: 50%; margin-top: 22px; background: #000; }
+.pic.logo.wide { aspect-ratio: 2 / 1; align-self: center; }
+.proj:hover .pic.logo > img, .proj:hover .pic.poster > img { transform: scale(1.03); }
+.xp .d::after { min-width: 12px; }
+.skills-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(14px, 1.8vw, 24px); margin-top: clamp(40px, 5vw, 70px); }
+.sk { border: 1px solid var(--line-soft); padding: 28px 26px 30px; display: flex; flex-direction: column; gap: 18px; min-width: 0; transition: border-color .3s, background .3s; }
+.sk:hover { border-color: var(--line); background: rgba(255,255,255,.02); }
+.sk h3 { font-size: 22px; font-weight: 600; line-height: 1.25; letter-spacing: -.01em; }
+.sk ul { display: flex; flex-wrap: wrap; gap: 10px; }
+.sk li { border: 1px solid var(--line); border-radius: 999px; padding: 7px 15px; font-size: 13.5px; line-height: 1.45; color: #dfe3ea; transition: background .3s, color .3s, border-color .3s; }
+.sk li:hover { background: var(--fg); color: var(--bg); border-color: var(--fg); }
+.btn-box { display: inline-block; border: 1px solid var(--line); padding: 18px 30px; font-size: 12px; font-weight: 600; letter-spacing: .22em; text-transform: uppercase; text-align: center; transition: background .3s, color .3s, border-color .3s; }
+.btn-box:hover { background: var(--fg); color: var(--bg); border-color: var(--fg); }
+.cform { width: 100%; max-width: 640px; display: grid; gap: 10px; text-align: left; margin-top: 12px; }
+.cform label { font-size: 13px; color: var(--mut); margin-top: 8px; }
+.cform input, .cform select, .cform textarea { width: 100%; font: inherit; font-size: 16px; color: var(--fg); background: rgba(255,255,255,.045); border: 1px solid var(--line); border-radius: 4px; padding: 14px 16px; }
+.cform textarea { resize: vertical; min-height: 140px; }
+.cform input:focus, .cform select:focus, .cform textarea:focus { outline: 1px solid var(--fg); outline-offset: 2px; border-color: var(--fg); }
+.cform [aria-invalid="true"] { border-color: #e58a8a; }
+.cf-actions { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 16px; }
+.btn-fill, .btn-out { display: inline-grid; place-items: center; padding: 18px 34px; border-radius: 999px; font-size: 12px; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; border: 1px solid var(--fg); transition: background .3s, color .3s; }
+.btn-fill { background: var(--fg); color: var(--bg); }
+.btn-fill:hover { background: transparent; color: var(--fg); }
+.btn-out { color: var(--fg); border-color: var(--line); }
+.btn-out:hover { background: var(--fg); color: var(--bg); border-color: var(--fg); }
+.cf-status { min-height: 1.4em; font-size: 14.5px; line-height: 1.6; color: #cdd2db; }
+.cf-fallback { display: grid; gap: 10px; }
+.cf-fallback textarea { min-height: 170px; font-size: 14px; }
+.cf-addr { color: var(--fg); user-select: all; }
+.mv-grid { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: clamp(36px, 6vw, 96px); margin-top: clamp(40px, 5vw, 70px); align-items: start; }
+.mv-txt { display: grid; gap: clamp(36px, 4.5vw, 60px); }
+.mv-txt h3 { font-size: clamp(34px, 4.6vw, 68px); font-weight: 700; letter-spacing: -.03em; line-height: 1; margin: 14px 0 22px; text-transform: uppercase; }
+.mv-txt p { font-size: 18px; line-height: 1.75; color: #dfe3ea; max-width: 560px; }
+.mv-pics { max-width: 460px; width: 100%; justify-self: end; }
+.mv-pics .arch { min-height: 0; aspect-ratio: 3 / 4.2; background: #20242e; }
+.mv-pics .arch img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.mv-pics .arch img { object-position: 50% 38%; }
+@media (max-width: 1000px) {
+  .svc-cards { grid-template-columns: 1fr; }
+  .svc-cards .card { min-height: 0; }
+  .skills-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .mv-grid { grid-template-columns: 1fr; }
+  .grid4 { grid-template-columns: 1fr; row-gap: 28px; }
+  .c2-4 { grid-column: 1; }
+  .svc-cards, .mk { grid-template-columns: 1fr; }
+  .card { min-height: 0; }
+  .intro { grid-template-columns: 1fr; }
+  .work { display: block; }
+  .work-side .stick { position: static; height: auto; min-height: 0; flex-direction: row; align-items: center; margin-bottom: 48px; }
+  .proj, .proj:nth-child(even) { grid-template-columns: 1fr; }
+  .proj:nth-child(even) .pic { order: 0; }
+  .pic { aspect-ratio: 4 / 3; }
+  .quote { grid-template-columns: 1fr; }
+  .q-nav { grid-template-rows: none; grid-template-columns: 1fr 1fr; border-inline: 0; border-bottom: 1px solid var(--line-soft); order: -1; }
+  .q-nav button { writing-mode: horizontal-tb; transform: none; padding-block: 22px; }
+  .q-nav button + button { border-top: 0; border-left: 1px solid var(--line-soft); }
+  .q-pic { min-height: 260px; margin: 0 16px 16px; }
+  .arches { grid-template-columns: 1fr; justify-items: center; }
+  .arch.main { order: -1; width: min(100%, 330px); }
+  .arch.side { width: 100%; min-height: 0; border-radius: 28px; border: 1px solid var(--line-soft); padding: 32px; }
+  .big-name { margin-top: -0.5em; }
+  .big-name { margin-top: -0.5em; }
+  .xp > button, .xp-body { grid-template-columns: 1fr 28px; }
+  .xp .d { grid-column: 1 / -1; font-size: 20px; }
+  .xp .d::after { max-width: 40px; }
+  .xp-body ul { grid-column: 1 / -1; }
+  .cert { grid-template-columns: 1fr; gap: 6px; }
+}
+@media (max-width: 640px) {
+  .hdr { height: 68px; grid-template-columns: 1fr auto 1fr; }
+  .hdr > * { padding-inline: 12px; }
+  .hdr .l a { font-size: 10px; gap: 8px; letter-spacing: .2em; }
+  .hdr .logo { font-size: 13px; }
+  .hdr .r .cur { display: none; }
+  .hdr .r { justify-content: flex-end; }
+  .burger { width: 30px; height: 20px; }
+  .menu-top { height: 68px; }
+  .marq span { -webkit-text-stroke-width: 1.5px; }
+  .hero-cta { gap: 18px 32px; }
+  .scroll-arrow { display: none; }
+  .logo-item { width: 240px; }
+  .btn-ell { padding: 26px 40px; }
+  .skills-grid { grid-template-columns: 1fr; }
+  .btn-fill, .btn-out { flex: 1 1 100%; }
+  .arrows { height: 90px; }
+  .foot nav { grid-template-columns: 1fr; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .marq .trk, .logos .trk, .circle svg { animation: none; }
+  * { transition-duration: .01ms !important; }
+}
+</style>
+
+<header class="hdr" id="top">
+  <div class="l"><a href="#parcours" class="label">Mon parcours</a></div>
+  <a class="logo" href="#accueil" aria-label="Vanessa Meli Dyoulaye, accueil">Vanessa Dyoulaye Meli</a>
+  <div class="r">
+    <span class="cur label" id="cur" aria-hidden="true">Accueil</span>
+    <button class="burger" id="menuBtn" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu"><i></i><i></i><i></i></button>
+  </div>
+</header>
+
+<div class="menu" id="menu" hidden role="dialog" aria-modal="true" aria-label="Menu principal">
+  <div class="menu-top"><b>Vanessa Dyoulaye Meli</b><button class="x-btn" id="menuClose" aria-label="Fermer le menu"></button></div>
+  <nav>
+    <a href="#accueil"><small>/</small>Accueil</a>
+    <a href="#expertises"><small>/</small>Services</a>
+    <a href="#realisations"><small>/</small>Réalisations</a>
+    <a href="#marketing"><small>/</small>Marketing 360°</a>
+    <a href="#parcours"><small>/</small>Parcours</a>
+    <a href="#apropos"><small>/</small>À propos</a>
+    <a href="#contact"><small>/</small>Contact</a>
+  </nav>
+  <div class="menu-foot"><span>Douala, Cameroun</span><span>+237 655 42 48 33</span><span>+237 652 28 84 06</span><span>dyoulaye1@gmail.com</span></div>
+</div>
+
+<main>
+<section class="hero" id="accueil" data-name="Accueil">
+  <img class="hero-img" src="images/hero.webp" width="1800" height="1200" alt="" fetchpriority="high" decoding="async">
+  <h1 class="sr">Vanessa Meli Dyoulaye, experte en gestion de projets : entrepreneuriat, accompagnement de porteurs de projets, mobilisation de financements et marketing 360°, tous secteurs, avec une expertise en énergie</h1>
+  <div class="marq" aria-hidden="true"><div class="trk" id="m1"></div></div>
+  <div class="marq rev" aria-hidden="true"><div class="trk" id="m2"></div></div>
+  <div class="hero-cta">
+    <a class="link-line" href="#realisations">Mes réalisations</a><i class="dot" aria-hidden="true"></i><a class="link-line" href="#expertises">Mes services</a>
+  </div>
+  <svg class="scroll-arrow" viewBox="0 0 28 28" fill="none" stroke="#fff" stroke-width="1" aria-hidden="true"><path d="M4 4l20 20M24 10v14H10"/></svg>
+</section>
+
+<section class="sec" id="expertises" data-name="Services">
+  <div class="wrap grid4">
+    <div class="label mut">/Services</div>
+    <div class="c2-4">
+      <h2 class="h2">Ce que je peux faire pour vous</h2>
+      <p class="lead">Un projet à structurer, à financer ou à lancer, dans l'énergie comme dans tout autre secteur.</p>
+      <div class="svc-cards">
+        <article class="card">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1"><path d="M12 3v12M7 8l5-5 5 5M5 21h14"/></svg></div>
+          <h3>Entrepreneuriat</h3>
+          <p>Je vous aide à passer de l'idée à l'entreprise : modèle économique, plan d'affaires, structuration juridique et financière, prévisions de trésorerie.</p>
+          <p class="proof"><span class="label mut">Preuves</span>Création de Green Innovators SARL (2025) · Certification Goldman Sachs 10,000 Women (2026)</p>
+        </article>
+        <article class="card">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1"><path d="M13 2L5 14h6l-1 8 8-12h-6z"/></svg></div>
+          <h3>Accompagnement et financement</h3>
+          <p>Je structure votre projet et je monte vos dossiers de candidature pour des concours, des subventions et des appels à financement, quel que soit votre secteur.</p>
+          <p class="proof"><span class="label mut">Preuves</span>Plus de 10 porteurs de projets accompagnés pour le concours de plans d'affaires (2e cycle, en cours) · PROGAZ, lauréat du Fonds Proto (2026) · Subvention MG du ROGEAP (2025)</p>
+        </article>
+        <article class="card">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1"><rect x="5" y="3" width="14" height="7"/><rect x="5" y="14" width="14" height="7"/></svg></div>
+          <h3>Leadership et gestion de projets</h3>
+          <p>Je pilote des projets et des équipes : planification, coordination, suivi-évaluation et reporting auprès des partenaires.</p>
+          <p class="proof"><span class="label mut">Preuves</span>Direction d'une équipe de plus de 10 personnes · Présidente du Conseil d'Administration d'APRODDES · Certifications en management de projets et en MEAL</p>
+        </article>
+        <article class="card">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1"><path d="M4 20V14M9 20V9M14 20V12M19 20V4"/></svg></div>
+          <h3>Marketing 360°</h3>
+          <p>Je diagnostique votre situation commerciale, je construis un plan d'action chiffré et je pilote le budget et les indicateurs.</p>
+          <p class="proof"><span class="label mut">Preuves</span>Spécialisation marketing numérique (OIF, D-CLIC, 100 h) · Gestion de projets marketing 360 (OIF, D-CLIC)</p>
+        </article>
+      </div>
+      <div class="sector"><span class="label mut">Secteur de prédilection</span><p>L'énergie solaire et l'accès à l'énergie, avec Green Innovators SARL.</p></div>
+      <div class="whom"><span class="label mut">Pour qui</span>
+        <ul class="pills"><li>Porteurs de projets</li><li>Startups et PME</li><li>Associations et ONG</li><li>Programmes d'incubation</li></ul>
+      </div>
+      <div class="svc-cta"><a class="link-line" href="#contact">Parlons de votre projet</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" data-name="Accueil">
+  <div class="wrap intro">
+    <div class="txt">
+      <h2 class="h2">Certaines trajectoires commencent par un poste. D'autres par une idée.</h2>
+      <div style="display:grid;gap:28px;max-width:520px">
+        <p class="mut" style="font-size:17px;line-height:1.8">Mon parcours va des énergies renouvelables à l'accompagnement de projets de tout secteur, jusqu'à la création d'une entreprise.</p>
+        <a class="link-line" href="#apropos" style="width:fit-content">En savoir plus</a>
+      </div>
+    </div>
+    <div class="panel art" role="group" aria-label="Chiffres clés">
+      <div class="stat"><b>2025</b><span>Green Innovators SARL formalisée juridiquement</span></div>
+      <div class="stat"><b>+10</b><span>personnes dans l'équipe que je dirige</span></div>
+      <div class="stat"><b>+10</b><span>porteurs de projets en cours d'accompagnement pour le concours de plans d'affaires (2e cycle)</span></div>
+      <div class="stat"><b>2</b><span>projets financés par la Banque mondiale auxquels j'ai contribué</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="realisations" data-name="Réalisations">
+  <div class="wrap work">
+    <div class="work-side">
+      <div class="stick">
+        <div class="label mut">/Réalisations</div>
+        <a class="circle label" href="#parcours" aria-label="Voir tout le parcours"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="49.3"/></svg><span>Voir tout</span></a>
+      </div>
+    </div>
+    <div class="work-list">
+      <article class="proj">
+        <div class="pic photo"><img src="images/asc27.webp" width="1000" height="667" loading="lazy" decoding="async" alt="Vanessa Meli Dyoulaye recevant le certificat de finaliste de l'ASC27 Cameroon Pitch Competition au nom de Green Innovators SARL"><img class="inset" src="images/vanessa-conference.webp" width="720" height="1279" loading="lazy" decoding="async" alt="Vanessa Meli Dyoulaye prenant la parole lors de l'événement"></div>
+        <div class="proj-info">
+          <div class="label mut">Concours · 2026</div>
+          <div><h3>Finaliste, Africa Pitch Competition &amp; Roadshow</h3><p>Finaliste représentant Green Innovators SARL au Cameroun, lors de l'événement organisé par le PNUD et Accelerate Africa dans le cadre de l'Africa Startup Congress (ASC27).</p></div>
+        </div>
+      </article>
+      <article class="proj">
+        <div class="pic photo"><img src="images/atelier-mai-2026.webp" width="1100" height="733" loading="lazy" decoding="async" style="object-position:50% 60%" alt="Photo de groupe des participants à l'atelier national organisé par le PNUD et le MINAT, mai 2026"></div>
+        <div class="proj-info">
+          <div class="label mut">Atelier national · Mai 2026</div>
+          <div><h3>Représentation d'APRODDES à l'atelier national sur les radios communautaires</h3><p>J'ai représenté APRODDES à l'Atelier national sur le développement des émissions de radios communautaires liées à la gestion des risques de catastrophes et à l'adaptation au changement climatique, organisé par le PNUD et le MINAT.</p></div>
+        </div>
+      </article>
+      <article class="proj">
+        <div class="pic poster"><img src="images/affiche-cpa.webp" width="596" height="335" loading="lazy" decoding="async" alt="Affiche du Concours de Plans d'Affaires, cycle 2, Coopération Cameroun Banque mondiale"></div>
+        <div class="proj-info">
+          <div class="label mut">Accompagnement · En cours</div>
+          <div><h3>Concours de plans d'affaires du projet Filets sociaux adaptatifs et d'inclusion économique (PFS-AIE), 2e cycle</h3><p>Incubation et accompagnement de plus de 10 porteurs de projets, tous secteurs confondus, dans la structuration et le montage de leurs dossiers. Les notes conceptuelles sont soumises, la validation est en attente.</p>
+          <img class="badge" src="images/logo-pfs-aie.webp" width="447" height="447" loading="lazy" decoding="async" alt="Logo du Projet Filets Sociaux Adaptatifs et d'Inclusion Économique (PFS-AIE)"></div>
+        </div>
+      </article>
+      <article class="proj">
+        <div class="pic photo"><img src="images/progaz-cheque.webp" width="1000" height="750" loading="lazy" decoding="async" alt="Valérie Fobasso tenant le chèque-accompagnement du Fonds Proto pour le projet PROGAZ"></div>
+        <div class="proj-info">
+          <div class="label mut">Accompagnement · 2026</div>
+          <div><h3>PROGAZ, lauréat du Fonds Proto</h3><p>Parmi les 5 jeunes porteurs de projets que j'ai accompagnés : Valérie Fobasso, incubée, suivie dans le développement, la structuration et la recherche de financement de son projet PROGAZ, lauréat du Fonds d'Appui au Prototypage de l'État du Cameroun.</p>
+          <figure class="pic2 sub-label"><img src="images/progaz-ceremonie.webp" width="900" height="600" loading="lazy" decoding="async" alt="Photo de groupe des lauréats du Fonds Proto avec leurs chèques-accompagnement"><figcaption>Cérémonie de remise des chèques du Fonds Proto.</figcaption></figure></div>
+        </div>
+      </article>
+      <article class="proj">
+        <div class="pic logo"><img src="images/logo-green-innovators.webp" width="1000" height="721" loading="lazy" decoding="async" alt="Logo de Green Innovators SARL : un soleil, un panneau solaire et les lettres GI"></div>
+        <div class="proj-info">
+          <div class="label mut">Entreprise · 2025</div>
+          <div><h3>Création de Green Innovators SARL</h3><p>Conception, montage et formalisation juridique d'une entreprise d'énergie solaire et de services liés aux énergies renouvelables.</p></div>
+        </div>
+      </article>
+      <article class="proj">
+        <div class="pic"><img src="images/affiche-cpa-cycle1.webp" width="447" height="447" loading="lazy" decoding="async" alt="Affiche du Concours de Plans d'Affaires, 1er cycle, Coopération Cameroun Banque mondiale, inscriptions jusqu'au 10 septembre 2024"></div>
+        <div class="proj-info">
+          <div class="label mut">Financement · 2024 – 2025</div>
+          <div><h3>Concours de plans d'affaires, 1er cycle</h3><p>Concours lancé en 2024 dans le cadre de la coopération Cameroun – Banque mondiale. Conception et montage de mon projet, financé par la Banque mondiale en 2025, avec la mise en œuvre du projet PFS-AIE (filets sociaux adaptatifs, inclusion économique).</p></div>
+        </div>
+      </article>
+      <article class="proj">
+        <div class="pic photo"><img src="images/cpa-cheques.webp" width="415" height="739" loading="lazy" decoding="async" style="object-position:50% 62%" alt="Cérémonie de remise des chèques du Concours de plans d'affaires, cycle 1, à Yaoundé"><img class="inset" src="images/cpa-participants.webp" width="720" height="405" loading="lazy" decoding="async" style="object-position:40% 50%;left:3%;right:auto;height:42%" alt="Participants à la cérémonie portant les t-shirts du Concours de plans d'affaires"></div>
+        <div class="proj-info">
+          <div class="label mut">Cérémonie · Février 2026</div>
+          <div><h3>Remise des chèques, Concours de plans d'affaires, 1er cycle</h3><p>En tant que Directrice Générale, j'ai représenté Green Innovators SARL à la cérémonie de remise des chèques du Concours de plans d'affaires (CPA), cycle 1, remporté en 2024 et financé en 2025. La cérémonie s'est tenue en février 2026 à l'hôtel Hilton de Yaoundé.</p></div>
+        </div>
+      </article>
+      <article class="proj">
+        <div class="pic logo wide"><img src="images/logo-rogeap.webp" width="1000" height="212" loading="lazy" decoding="async" alt="Logo du projet ROGEAP de la CEDEAO, avec la Banque mondiale, la BOAD, l'ECREEE et le Clean Technology Fund"></div>
+        <div class="proj-info">
+          <div class="label mut">Subvention · 2025</div>
+          <div><h3>Candidature Start Engineering au ROGEAP</h3><p>Pilotage du montage de la candidature au financement MG du ROGEAP, porté par la CEDEAO et financé par la Banque mondiale. Subvention MG obtenue en 2025.</p></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="logos" aria-label="Organisations avec lesquelles j'ai travaillé">
+  <div class="trk" id="logos"></div>
+</section>
+
+<section class="sec" id="marketing" data-name="Marketing 360°">
+  <div class="wrap grid4">
+    <div class="label mut">/Marketing 360°</div>
+    <div class="c2-4">
+      <h2 class="h2">Ce que j'ai appris en marketing 360°</h2>
+      <p class="lead">Deux formations de l'Organisation internationale de la Francophonie (programme D-CLIC), appliquées à des cas pratiques.</p>
+      <div class="mk">
+        <article class="card"><span class="label mut">OIF · D-CLIC · Mai – juillet 2026</span><h3>Spécialisation en marketing numérique</h3><p>Stratégie 360°, dataviz et campagnes. Parcours de 100 heures.</p></article>
+        <article class="card"><span class="label mut">OIF · D-CLIC · 2026</span><h3>Gestion de projets marketing 360</h3><p>Formation en gestion de projets marketing 360°, dans le programme D-CLIC de l'Organisation internationale de la Francophonie.</p></article>
+      </div>
+      <div class="xp-list" id="mkList" style="margin-top:clamp(40px,5vw,72px)"></div>
+      <p class="chips-sm">Les exemples ci-dessus, dont la marque ROBUST, sont des cas pratiques réalisés pendant la formation.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec quote-sec" data-name="Vision">
+  <div class="quote">
+    <div class="q-nav"><button id="qPrev" aria-label="Citation précédente">PRÉC.</button><button id="qNext" aria-label="Citation suivante">SUIV.</button></div>
+    <div class="q-body">
+      <blockquote id="qText" aria-live="polite">« La valeur d'un projet ne réside pas uniquement dans la qualité de son idée, mais dans la capacité à lui donner une structure, une crédibilité et une trajectoire. »</blockquote>
+      <div class="q-by"><div class="av"><img src="images/portrait.webp" alt="Portrait de Vanessa Meli Dyoulaye" width="800" height="875" loading="lazy" decoding="async"></div><div><b>Vanessa Meli Dyoulaye</b><span class="label mut" id="qRole" style="font-size:11px">Fondatrice &amp; Directrice Générale</span></div></div>
+    </div>
+    <div class="q-pic art" id="qPic" style="--h:205" aria-hidden="true"></div>
+  </div>
+</section>
+
+<section class="sec about" id="apropos" data-name="À propos">
+  <div class="wrap">
+    <div class="label">/À propos/</div>
+    <h2 class="h2">Qui est Vanessa&nbsp;?</h2>
+    <p class="label mut" style="margin-top:22px;line-height:2">Experte en gestion de projets · Énergie &amp; développement durable</p>
+    <div class="arches">
+      <div class="arch side"><span class="label mut">Formation</span><h3>Spécialisée en économie de l'énergie et environnement</h3><p>Gestion de cycle de projet, MEAL, modélisation financière</p></div>
+      <div class="arch main"><img src="images/portrait.webp" alt="Vanessa Meli Dyoulaye prenant la parole lors d'une conférence" width="800" height="875" loading="lazy" decoding="async"></div>
+      <div class="arch side"><span class="label mut">Langues</span><h3>Français courant<br>Anglais notions</h3><p>Douala, Cameroun</p></div>
+    </div>
+    <div class="big-name outline" aria-hidden="true">Vanessa Dyoulaye Meli</div>
+    <div class="bio">
+      <p><strong>Dirigeante d'entreprise et experte en ingénierie de projets à fort impact</strong>, je suis spécialisée dans les énergies renouvelables, l'accès à l'électricité décentralisée et la mobilisation de financements internationaux. J'accompagne aussi des porteurs de projets de tous secteurs dans la structuration et la recherche de financements.</p>
+      <p>Ma trajectoire s'est construite autour d'une idée : partir d'un besoin identifié, chercher à comprendre ce qui l'empêche d'être résolu, puis construire progressivement une réponse suffisamment solide pour devenir un projet, trouver des partenaires et mobiliser des ressources.</p>
+      <p>Cette démarche m'a conduite à évoluer <strong>entre énergies renouvelables, développement de projets, entrepreneuriat et mobilisation de financements</strong>, jusqu'à porter moi-même la création d'une entreprise.</p>
+      <p>C'est cette capacité à faire émerger des possibilités là où il n'existe encore que des besoins que je souhaite continuer à développer, au service de projets porteurs de transformation.</p>
+      <p style="margin-top:36px"><a class="btn-box" href="cv/CV-Vanessa-Meli-Dyoulaye.pdf" target="_blank" rel="noopener">Télécharger mon CV</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="mission" data-name="Mission">
+  <div class="wrap">
+    <div class="label">/Mission &amp; vision/</div>
+    <div class="mv-grid">
+      <div class="mv-txt">
+        <div><span class="label mut">Ma mission</span><h3 class="outline">Tenir parole</h3>
+          <p>Je transforme des idées en projets solides et financables. J'accompagne chaque porteur de projet, quel que soit son secteur, de la première esquisse jusqu'au dossier déposé, avec rigueur et honnêteté sur ce qui est réaliste. Ce que je m'engage à faire, je le fais, et je le dis clairement quand ce n'est pas possible.</p></div>
+        <div><span class="label mut">Ma vision</span><h3 class="outline">Des résultats</h3>
+          <p>Je veux voir des projets, des entreprises et des communautés s'équiper, se financer et grandir durablement. Mon repère&nbsp;: des résultats concrets, pas des promesses.</p></div>
+      </div>
+      <div class="mv-pics">
+        <div class="arch"><img src="images/vanessa-bureau.webp" width="800" height="1200" loading="lazy" decoding="async" alt="Vanessa Meli Dyoulaye dans son bureau, devant le logo de Green Innovators SARL"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="parcours" data-name="Parcours">
+  <div class="wrap grid4">
+    <div class="label mut">/Parcours</div>
+    <div class="c2-4">
+      <h2 class="h2" style="margin-bottom:clamp(40px,5vw,72px)">Expérience professionnelle</h2>
+      <div class="xp-list" id="xp"></div>
+
+      <h2 class="h2 sub-h">Compétences clés</h2>
+      <div class="skills-grid" id="skills"></div>
+
+      <h2 class="h2 sub-h" style="margin-bottom:36px">Certifications et formations</h2>
+      <div id="certs"></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec contact" id="contact" data-name="Contact">
+  <div class="wrap" style="display:grid;justify-items:center;gap:28px;width:100%">
+    <div class="label">/Parlons-en/</div>
+    <h2 class="h2">Un projet à structurer ou à financer, quel que soit votre secteur&nbsp;?</h2>
+    <form class="cform" id="cform" novalidate aria-label="Formulaire de contact">
+      <p class="lead" style="margin:0 0 6px">Décrivez votre projet en quelques lignes. Je vous réponds personnellement.</p>
+      <label for="cf-name">Votre nom</label>
+      <input id="cf-name" name="name" type="text" autocomplete="name" required>
+      <label for="cf-mail">Votre e-mail</label>
+      <input id="cf-mail" name="email" type="email" autocomplete="email" required>
+      <label for="cf-need">Votre besoin</label>
+      <select id="cf-need" name="need">
+        <option>Création d'entreprise (entrepreneuriat)</option>
+        <option>Accompagnement et recherche de financement</option>
+        <option>Gestion de projet ou d'équipe</option>
+        <option>Marketing 360°</option>
+        <option>Énergie solaire et accès à l'énergie</option>
+        <option>Autre demande</option>
+      </select>
+      <label for="cf-msg">Message</label>
+      <textarea id="cf-msg" name="message" rows="5" required></textarea>
+      <div class="cf-actions">
+        <button type="submit" class="btn-fill">Envoyer par e-mail</button>
+        <a class="btn-out" id="cf-wa" href="https://wa.me/237655424833" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+      <p class="cf-status" id="cf-status" role="status" aria-live="polite"></p>
+      <div class="cf-fallback" id="cf-fallback" hidden>
+        <label for="cf-out">Message prêt à envoyer à <span class="cf-addr">dyoulaye1@gmail.com</span></label>
+        <textarea id="cf-out" readonly></textarea>
+        <div class="cf-actions" style="margin-top:0"><button type="button" class="btn-out" id="cf-copy">Copier le message</button></div>
+      </div>
+    </form>
+    <a class="btn-box" href="cv/CV-Vanessa-Meli-Dyoulaye.pdf" target="_blank" rel="noopener">Télécharger mon CV</a>
+    <div class="contact-lines">
+      <button type="button" data-copy="dyoulaye1@gmail.com" aria-label="Copier l'adresse e-mail dyoulaye1@gmail.com">dyoulaye1@gmail.com</button>
+      <button type="button" data-copy="+237 655 42 48 33" aria-label="Copier le numéro +237 655 42 48 33">+237 655 42 48 33</button>
+      <button type="button" data-copy="+237 652 28 84 06" aria-label="Copier le numéro +237 652 28 84 06">+237 652 28 84 06</button>
+      <a href="https://www.linkedin.com/in/vanessa-meli-dyoulaye-264b2018b" target="_blank" rel="noopener" style="text-decoration:underline;text-underline-offset:5px;text-decoration-color:var(--line)">LinkedIn</a>
+      <span id="copied" class="mut" aria-live="polite"></span>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <nav aria-label="Pied de page">
+      <a href="#accueil">Accueil</a><a href="#realisations">Réalisations</a>
+      <a href="#expertises">Services</a><a href="#parcours">Parcours</a>
+      <a href="#apropos">À propos</a><a href="#contact">Contact</a>
+    </nav>
+    <div class="social">
+      <a href="https://www.linkedin.com/in/vanessa-meli-dyoulaye-264b2018b" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 10v7M8 7v.01M12 17v-7M12 13a3 3 0 016 0v4"/></svg></a>
+      <a href="https://wa.me/237655424833" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1"><path d="M4 20l1.3-4.1A8 8 0 1112 20a8 8 0 01-3.9-1z"/><path d="M9 8.5c0 3 2.5 5.5 5.5 5.5l1-1.5-1.8-1-.8.7a3.6 3.6 0 01-1.8-1.8l.7-.8-1-1.8z"/></svg></a>
+    </div>
+    <p class="copy">© 2026 Vanessa Meli Dyoulaye · Douala, Cameroun</p>
+  </div>
+</footer>
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Vanessa Meli Dyoulaye","jobTitle":"Fondatrice et Directrice Générale, Green Innovators SARL","worksFor":{"@type":"Organization","name":"Green Innovators SARL"},"address":{"@type":"PostalAddress","addressLocality":"Douala","addressCountry":"CM"},"sameAs":["https://www.linkedin.com/in/vanessa-meli-dyoulaye-264b2018b"],"knowsAbout":["Entrepreneuriat","Gestion de projets","Mobilisation de financements","Marketing 360°","Énergies renouvelables"]}</script>
+<script>
+(function () {
+  var $ = function (s, r) { return (r || document).querySelector(s); };
+  var esc = function (s) { return s.replace(/&/g, '&amp;').replace(/</g, '&lt;'); };
+
+  /* Bandeaux du hero */
+  function fill(el, items) {
+    var one = items.map(function (t) { return '<span>' + esc(t) + '</span>'; }).join('');
+    el.innerHTML = one + one + one + one;
+  }
+  fill($('#m1'), ['Entrepreneuriat', 'Gestion de projets', 'Mobilisation de financements', 'Marketing 360°']);
+  fill($('#m2'), ['Basée à Douala, Cameroun', 'Fondatrice de Green Innovators SARL', 'Finaliste ASC27 Pitch Competition 2026']);
+
+  /* Organisations */
+  var orgs = ['Green Innovators', 'APRODDES', 'Start Engineering', 'Groupe SOTAC', 'OAI-DEMOS'];
+  var lg = orgs.concat(orgs, orgs, orgs).map(function (o) { return '<div class="logo-item"><span>' + esc(o) + '</span></div>'; }).join('');
+  $('#logos').innerHTML = lg;
+
+  /* Parcours */
+  var xp = [
+    ['2025 –', 'Green Innovators SARL', 'Fondatrice & Directrice Générale · Mars 2025 – Aujourd\'hui', [
+      'Direction et développement d\'une entreprise spécialisée dans les solutions d\'énergie solaire et les services liés aux énergies renouvelables.',
+      'Conception et structuration de projets d\'électrification solaire, d\'irrigation et de pompage solaire, notamment pour les communautés rurales et périurbaines.',
+      'Élaboration de plans d\'affaires, de propositions de projets et de dossiers de financement ; recherche et mobilisation de partenaires.',
+      'Développement de stratégies de marketing numérique et de communication, et de solutions de paiement adaptées aux clients (modèle PAYGO).']],
+    ['2022 –', 'APRODDES', 'Présidente du Conseil d\'Administration & Consultante · Novembre 2022 – Aujourd\'hui', [
+      'Définition des orientations stratégiques de l\'organisation de la société civile : lutte contre le dérèglement climatique, accès durable à l\'énergie et inclusion socio-économique.',
+      'Supervision et accompagnement de terrain de forages solaires communautaires à Bonepoupa et dans l\'Est du Cameroun (mobilisation, comités de gestion).',
+      'Coordination et accompagnement de projets de développement local : inclusion économique, accès à l\'énergie et mobilisation communautaire.']],
+    ['2019 – 2025', 'Start Engineering', 'Co-fondatrice & Responsable de Projets Financements · Août 2019 – Décembre 2025', [
+      'Pilotage complet du montage de la candidature à la subvention Matching Grant (MG) du ROGEAP, porté par la CEDEAO et financé par la Banque mondiale : proposition technique complète, états financiers prévisionnels, subvention obtenue en 2025.',
+      'Coordination pluridisciplinaire des fiches projets, des études de faisabilité et des dossiers de conformité technique, en lien étroit avec les bailleurs internationaux.',
+      'Coordination et préparation de dossiers de candidature à des opportunités de financement.']],
+    ['2022 – 2023', 'Groupe SOTAC', 'Coordinatrice de Projets · Mars 2022 – Juin 2023 · Yaoundé & Douala', [
+      'Planification, suivi d\'exécution et gestion contractuelle de projets d\'infrastructures et de centrales de production industrielle à l\'échelle nationale.',
+      'Collecte et consolidation de données d\'ingénierie, reporting d\'avancement auprès des comités de direction et respect rigoureux des délais de livraison.']],
+    ['2022', 'OAI-DEMOS', 'Responsable du Département Entrepreneuriat et Innovations Technologiques · Février – Juin 2022', [
+      'Supervision d\'enquêtes sur la satisfaction des usagers des services publics (éducation, santé, hydraulique, services communaux).',
+      'Participation à un projet d\'unité de production et de distribution d\'énergie solaire photovoltaïque à Douala.',
+      'Participation à l\'étude de faisabilité d\'un projet de radio communautaire à Belél, présentée auprès de l\'UNESCO.']],
+    ['2021 – 2022', 'OAI-DEMOS', 'Assistante du Responsable Maturation des Projets · Juin 2021 – Janvier 2022', [
+      'Participation à la réalisation d\'études de faisabilité.',
+      'Participation à la conception et à la maturation de projets.',
+      'Participation aux activités de collecte et d\'analyse de données.']]
+  ];
+  var mkd = [
+    ['Audit 360°', 'Diagnostiquer', 'Comprendre pourquoi un trafic en hausse ne fait pas monter les ventes', [
+      'Audit marketing 360° d\'un cas en bâtiment et rénovation : trafic en hausse de 45 %, chiffre d\'affaires en recul de 15 %, ce qui révèle des failles de ciblage et de conversion.',
+      'Axes stratégiques : requalification de l\'acquisition (segmentation comportementale), optimisation du parcours de conversion et de la réactivité commerciale, clarification de la proposition de valeur pour une cible premium.']],
+    ['Plan et lancement', 'Planifier', 'Transformer un diagnostic en feuille de route', [
+      'Plan d\'action opérationnel en 5 phases : cadrage, cohérence de marque, requalification de l\'acquisition, optimisation du parcours de conversion, pilotage des KPI.',
+      'Rétro-planning de lancement en 4 phases (préparation, teasing, Jour J, amplification), avec marges de sécurité auprès des prestataires : agence web, imprimeur, influenceur, presse.',
+      'Cartographie phygitale et relations publiques : canaux physiques (affichage, flyers, point de vente) reliés aux canaux digitaux (site, réseaux sociaux, influence) par des ponts mesurables, comme les QR codes et les codes promo.',
+      'Brief créatif et cahier des charges d\'un site e-commerce : objectifs de conversion, personas, identité visuelle, fonctionnalités clés (Mobile Money), cadre technique et budgétaire.']],
+    ['KPI et budget', 'Piloter', 'Suivre les résultats et maîtriser les coûts', [
+      'Tableau de bord de pilotage : trafic, taux de conversion, coût par acquisition par segment, suivi budgétaire en temps réel.',
+      'Suivi budgétaire d\'un plan marketing de 1,77 M FCFA : allocation par poste, analyse des écarts, pilotage de la réserve pour aléas.',
+      'Benchmark des prix de marché à Douala : création graphique, honoraires des prestataires, intégration web, hébergement, publicité Meta Ads.',
+      'Bilan à 30 jours d\'un lancement phygital (cas pratique ROBUST) : chiffre d\'affaires de 7,7 M FCFA, ROI global de 191,5 %, rentabilité par canal (newsletter, influence, affichage, inauguration) et actions correctives.']],
+    ['Réunions', 'Coordonner', 'Faire avancer les décisions avec les équipes et les prestataires', [
+      'Modèles d\'ordre du jour et de compte rendu actionnable (méthode RIDA), illustrés par la réunion de lancement d\'un site e-commerce avec l\'agence : décisions, actions et jalons suivis.']]
+  ];
+  function acc(el, data, pre, small) {
+    el.innerHTML = data.map(function (e, i) {
+      return '<div class="xp"><button type="button" aria-expanded="' + (i === 0) + '" aria-controls="' + pre + i + '">' +
+        '<span class="d' + (small ? ' sm' : '') + '">' + esc(e[0]) + '</span><span class="t">' + esc(e[1]) + '<small>' + esc(e[2]) + '</small></span><span class="pm" aria-hidden="true"></span></button>' +
+        '<div class="xp-body" id="' + pre + i + '"' + (i === 0 ? '' : ' hidden') + '><ul>' + e[3].map(function (b) { return '<li>' + esc(b) + '</li>'; }).join('') + '</ul></div></div>';
+    }).join('');
+    el.addEventListener('click', function (ev) {
+      var b = ev.target.closest('button'); if (!b) return;
+      var open = b.getAttribute('aria-expanded') === 'true';
+      b.setAttribute('aria-expanded', String(!open));
+      document.getElementById(b.getAttribute('aria-controls')).hidden = open;
+    });
+  }
+  acc($('#xp'), xp, 'xpb', false);
+  acc($('#mkList'), mkd, 'mkb', true);
+
+  /* Compétences */
+  var sk = [
+    ['Montage et financement', ['Conception et structuration de projets', 'Études de faisabilité', 'Propositions de financement', 'Dossiers de candidature', 'Structuration financière', 'Recherche de partenaires financiers']],
+    ['Entrepreneuriat et stratégie', ['Accompagnement entrepreneurial', 'Planification d\'affaires', 'Développement commercial', 'Stratégie d\'entreprise']],
+    ['Gestion et leadership', ['Gestion et coordination de projets', 'Management d\'équipe', 'Suivi de la performance', 'Suivi, évaluation et apprentissage (MEAL)']],
+    ['Énergie et développement', ['Énergies renouvelables', 'Solaire photovoltaïque', 'Accès à l\'énergie', 'Développement local', 'Développement durable']],
+    ['Marketing 360°', ['Marketing numérique', 'Audit marketing 360°', 'Plan d\'action marketing', 'Rétro-planning de lancement', 'KPI et budget', 'Communication']],
+    ['Analyse et outils', ['Analyse financière', 'Prévisions de trésorerie', 'Collecte et analyse de données', 'Dataviz', 'Excel', 'Word', 'PowerPoint', 'Google Workspace', 'Google Forms']]
+  ];
+  $('#skills').innerHTML = sk.map(function (g) {
+    return '<section class="sk"><h3>' + esc(g[0]) + '</h3><ul>' + g[1].map(function (t) { return '<li>' + esc(t) + '</li>'; }).join('') + '</ul></section>';
+  }).join('');
+
+  /* Certifications */
+  var ce = [
+    ['31 oct. 2026', 'Goldman Sachs 10,000 Women', 'Coursera · environ 41 heures'],
+    ['2026', 'Compétences digitales et littératie financière', 'Union africaine CIEFFA & ImpactHER'],
+    ['Août 2026', 'Bases du MEAL', 'Cornerstone OnDemand Foundation / DisasterReady.org'],
+    ['2025', 'Égalité femmes-hommes dans l\'entreprise', 'Organisation internationale de la Francophonie (OIF)'],
+    ['Août 2022', 'Management des projets', 'Cornerstone OnDemand Foundation'],
+    ['Oct. 2020', 'Évaluation environnementale des politiques et projets de développement', 'Université Senghor d\'Alexandrie']
+  ];
+  $('#certs').innerHTML = ce.map(function (c) { return '<div class="cert"><b>' + esc(c[0]) + '</b><span>' + esc(c[1]) + '<em>' + esc(c[2]) + '</em></span></div>'; }).join('');
+
+  /* Citations */
+  var qs = [
+    ['La valeur d\'un projet ne réside pas uniquement dans la qualité de son idée, mais dans la capacité à lui donner une structure, une crédibilité et une trajectoire.', 205],
+    ['Partir d\'un besoin identifié, comprendre ce qui l\'empêche d\'être résolu, puis construire une réponse assez solide pour devenir un projet.', 32],
+    ['Faire émerger des possibilités là où il n\'existe encore que des besoins.', 150]
+  ];
+  var qi = 0;
+  function showQ(n) {
+    qi = (n + qs.length) % qs.length;
+    $('#qText').textContent = '« ' + qs[qi][0] + ' »';
+    $('#qPic').style.setProperty('--h', qs[qi][1]);
+  }
+  $('#qPrev').addEventListener('click', function () { showQ(qi - 1); });
+  $('#qNext').addEventListener('click', function () { showQ(qi + 1); });
+
+  /* Menu plein écran */
+  var menu = $('#menu'), mb = $('#menuBtn');
+  function openMenu() { menu.hidden = false; mb.setAttribute('aria-expanded', 'true'); document.body.style.overflow = 'hidden'; $('#menuClose').focus(); }
+  function closeMenu() { menu.hidden = true; mb.setAttribute('aria-expanded', 'false'); document.body.style.overflow = ''; mb.focus(); }
+  mb.addEventListener('click', openMenu);
+  $('#menuClose').addEventListener('click', closeMenu);
+  menu.addEventListener('click', function (e) { if (e.target.closest('nav a')) { menu.hidden = true; mb.setAttribute('aria-expanded', 'false'); document.body.style.overflow = ''; } });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !menu.hidden) closeMenu(); });
+
+  /* Section courante dans l'en-tête */
+  if ('IntersectionObserver' in window) {
+    var cur = $('#cur');
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (en) { if (en.isIntersecting && en.target.dataset.name) cur.textContent = en.target.dataset.name; });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    document.querySelectorAll('[data-name]').forEach(function (s) { io.observe(s); });
+  }
+
+  /* Formulaire de contact */
+  (function () {
+    var f = $('#cform'); if (!f) return;
+    var TO = 'dyoulaye1@gmail.com';
+    var nm = $('#cf-name'), ml = $('#cf-mail'), nd = $('#cf-need'), ms = $('#cf-msg'), st = $('#cf-status'), fb = $('#cf-fallback'), out = $('#cf-out'), wa = $('#cf-wa');
+    function body() {
+      return 'Bonjour Vanessa,\n\n' + ms.value.trim() + '\n\n' + nm.value.trim() + '\n' + ml.value.trim();
+    }
+    function subject() { return 'Portfolio : ' + nd.value; }
+    function syncWa() {
+      var t = 'Bonjour Vanessa, je vous écris depuis votre portfolio. Besoin : ' + nd.value + '.' + (ms.value.trim() ? '\n' + ms.value.trim() : '') + (nm.value.trim() ? '\n' + nm.value.trim() : '');
+      wa.href = 'https://wa.me/237655424833?text=' + encodeURIComponent(t);
+    }
+    [nm, ml, nd, ms].forEach(function (el) { el.addEventListener('input', syncWa); el.addEventListener('change', syncWa); });
+    syncWa();
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var bad = [];
+      [nm, ms].forEach(function (el) { var ko = !el.value.trim(); el.setAttribute('aria-invalid', ko); if (ko) bad.push(el); });
+      var okMail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(ml.value.trim());
+      ml.setAttribute('aria-invalid', !okMail); if (!okMail) bad.push(ml);
+      if (bad.length) { st.textContent = 'Merci de renseigner votre nom, un e-mail valide et votre message.'; bad[0].focus(); return; }
+      var txt = 'Objet : ' + subject() + '\n\n' + body();
+      out.value = txt; fb.hidden = false;
+      var a = document.createElement('a');
+      a.href = 'mailto:' + TO + '?subject=' + encodeURIComponent(subject()) + '&body=' + encodeURIComponent(body());
+      document.body.appendChild(a); a.click(); a.remove();
+      st.textContent = 'Votre messagerie devrait s\'ouvrir avec le message prêt à envoyer. Rien n\'est parti tant que vous ne l\'avez pas envoyé. Si rien ne s\'ouvre, copiez le message ci-dessous et envoyez-le à ' + TO + '.';
+    });
+    $('#cf-copy').addEventListener('click', function () {
+      var done = function () { st.textContent = 'Message copié. Collez-le dans votre messagerie, à destination de ' + TO + '.'; };
+      try { navigator.clipboard.writeText(out.value).then(done, function () { out.select(); st.textContent = 'Sélectionnez le texte et copiez-le.'; }); } catch (err) { out.select(); st.textContent = 'Sélectionnez le texte et copiez-le.'; }
+    });
+  })();
+
+  /* Copie des numéros */
+  document.querySelectorAll('[data-copy]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var v = b.dataset.copy, msg = $('#copied');
+      var done = function () { msg.textContent = 'Copié'; setTimeout(function () { msg.textContent = ''; }, 2200); };
+      try { navigator.clipboard.writeText(v).then(done, function () { msg.textContent = v; }); } catch (e) { msg.textContent = v; }
+    });
+  });
+})();
+</script>
+
+</body></html>

@@ -1,7 +1,17 @@
-{
+﻿{
   "version": 2,
   "cleanUrls": true,
   "trailingSlash": false,
+  "rewrites": [
+    {
+      "source": "/images/:path*",
+      "destination": "/:path*"
+    },
+    {
+      "source": "/cv/:path*",
+      "destination": "/:path*"
+    }
+  ],
   "headers": [
     {
       "source": "/(.*)",
@@ -25,7 +35,7 @@
       ]
     },
     {
-      "source": "/images/(.*)",
+      "source": "/(.*)\\.webp",
       "headers": [
         {
           "key": "Cache-Control",
@@ -34,7 +44,7 @@
       ]
     },
     {
-      "source": "/cv/(.*)",
+      "source": "/(.*)\\.pdf",
       "headers": [
         {
           "key": "Cache-Control",
